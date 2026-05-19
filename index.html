@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cafeteria</title>
+</head>
+<body>
+    
+    <img src="img/cafeteria.jpg" class="banner" alt="cafeteria">
+
+    <section id="menu">
+        <h2>Nuestro menú</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="img/cafe.jpg" alt="cafe">
+                <h3>Café</h3>
+                <p>2€</p>
+            </div>
+
+            <div class="card">
+                <img src="img/croissant.jpg" alt="croissant">
+                <h3>Croissant</h3>
+                <p>3€</p>
+            </div>
+
+            <div class="card">
+                <img src="img/batido.jpg" alt="batido">
+                <h3>Batido</h3>
+                <p>4€</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pedido">
+        <h2>Haz tu pedido</h2>
+
+        <input type="text" id="nombre" placeholder="Tu nombre">
+
+        <select id="producto">
+            <option>Café</option>
+            <option>Croissant</option>
+            <option>Batido</option>
+        </select>
+
+        <button onclick="hacerPedido()">Pedir</button>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <section id="reserva">
+        <h2>Reserva una mesa</h2>
+
+        <button onclick="mesaRandom()">Asignar mesa</button>
+
+        <p id="mesa"></p>
+    </section>
+
+    <section id="info">
+        <h2>Información</h2>
+
+        <button onclick="mostrarFecha()">Ver fecha</button>
+        <p id="fecha"></p>
+    </section>
+
+    <footer>
+        <p>Café Aroma 2026</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
